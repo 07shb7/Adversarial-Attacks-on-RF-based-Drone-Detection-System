@@ -6,7 +6,7 @@ The application processes dual-channel DroneRF spectra into `(33, 65, 1)` 2D log
 
 ---
 
-## Download — Windows Offline Installer (`v3.0.0`)
+## Download: Windows Offline Installer (`v3.0.0`)
 
 Download **`Drone_RF_v3.0.0_Setup.exe`** (`776.29 MB`) from **[Releases](https://github.com/07shb7/Adversarial-Attacks-on-RF-based-Drone-Detection-System/releases/latest)**.
 
@@ -15,7 +15,7 @@ Download **`Drone_RF_v3.0.0_Setup.exe`** (`776.29 MB`) from **[Releases](https:/
 | **Release** | `v3.0.0` |
 | **Platform** | Windows 10 / 11 (64-bit, x64 CPU with AVX/AVX2) |
 | **Disk Space** | ~5 GB free space |
-| **Prerequisites** | **None** — Python 3.13, TensorFlow, CustomTkinter, OpenPyXL, Pytest, and Visual C++ Runtime are all bundled offline |
+| **Prerequisites** | **None** (Python 3.13, TensorFlow, CustomTkinter, OpenPyXL, Pytest, and Visual C++ Runtime are all bundled offline) |
 | **SHA-256** | `5DE6C585DA2BA09404EEDC6770884D7D9192DA96ED28C06068195615B304347B` |
 
 ---
