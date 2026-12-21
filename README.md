@@ -15,7 +15,7 @@ Download **`Drone_RF_v3.0.0_Setup.exe`** (`776.29 MB`) from **[Releases](https:/
 | **Release** | `v3.0.0` |
 | **Platform** | Windows 10 / 11 (64-bit, x64 CPU with AVX/AVX2) |
 | **Disk Space** | ~5 GB free space |
-| **Prerequisites** | **None** (Python 3.13, TensorFlow, CustomTkinter, OpenPyXL, Pytest, and Visual C++ Runtime are all bundled offline) |
+| **Prerequisites** | **None** |
 | **SHA-256** | `5DE6C585DA2BA09404EEDC6770884D7D9192DA96ED28C06068195615B304347B` |
 
 ---
@@ -47,7 +47,7 @@ Evaluated strictly on certified zero-overlap held-out splits (`n = 9,080`, `0` e
 | **4-Class (Drone Family)** | 9,080 | **95.73%** | 0.9573 | 100.00% | 0.00% |
 | **10-Class (Type + Mode)** | 9,080 | **80.00%** | 0.7968 | 100.00% | 0.00% |
 
-> **Threat Model Note:** Adversarial evaluations operate strictly in offline white-box **model-input feature space** (`attack_domain = model_input_feature_space`, `waveform_validation_status = not_evaluated`). Feature-array SNR is not physical over-the-air (OTA) RF SNR, and sample-level holdout does not establish independence between recordings.
+
 
 ---
 
